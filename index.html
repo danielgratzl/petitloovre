@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petit Loovre — A Private Institution</title>
+  <meta name="description" content="Petit Loovre is a singular exhibition space located between the sink and the shower.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <noscript><style>.fade-in { opacity: 1 !important; transform: none !important; }</style></noscript>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="Petit Loovre — home">
+        <span class="nav__logo-text">Petit Loovre</span>
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="#collection" class="nav__link">Collection</a></li>
+        <li><a href="#visit" class="nav__link">Visit</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-menu__close" id="mobile-close" aria-label="Close menu">✕</button>
+    <ul class="mobile-menu__links" role="list">
+      <li><a href="#collection" class="mobile-menu__link">Collection</a></li>
+      <li><a href="#visit" class="mobile-menu__link">Visit</a></li>
+      <li><a href="#about" class="mobile-menu__link">About</a></li>
+      <li><a href="#contact" class="mobile-menu__link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main id="main">
+  <section class="hero" aria-label="Welcome to Petit Loovre">
+    <div class="hero__bg">
+      <img
+        src="./assets/img/hero_bw_grain.jpg"
+        alt="The exhibition space — a serene interior"
+        class="hero__img"
+        loading="eager"
+      >
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Currently Open</p>
+      <h1 class="hero__title">Petit Loovre</h1>
+      <p class="hero__subtitle">Presenting contemporary art within an unusually compact architectural setting.</p>
+      <div class="hero__ctas">
+        <a href="#collection" class="btn btn--primary">Current Exhibition</a>
+        <a href="#visit" class="btn btn--outline">Plan Your Visit</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-label">Scroll</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+  </section>
+
+  <section class="section" id="collection" aria-labelledby="collection-title">
+    <div class="section__inner">
+      <header class="section__header">
+        <p class="section__eyebrow">On View Now</p>
+        <h2 class="section__title" id="collection-title">Selected Works</h2>
+        <p class="section__subtitle">An exhibition dedicated equally to artistic significance and spatial compromise.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card fade-in">
+          <div class="card__img-wrap">
+            <img
+              src="./assets/img/shrigley_you_must_stay.jpg"
+              alt="David Shrigley (You must stay), 2007 — installation"
+              class="card__img"
+              loading="lazy"
+            >
+            <span class="card__badge">On View</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">You must stay, 2007</h3>
+            <p class="card__artist">David Shrigley</p>
+            <p class="card__text">Created by David Shrigley in collaboration with Third Drawer Down, You Must Stay transforms a functional floor rug into a quietly persuasive textual intervention - rendered in a striking pink and yellow cotton-polyester blend. Within the context of Petit Loovre, the phrase acquires a site-specific ambiguity, equally suggestive of artistic contemplation, social hospitality, and the occasionally unavoidable realities of the room itself.</p>
+          </div>
+        </article>
+
+        <article class="card fade-in">
+          <div class="card__img-wrap">
+            <img
+              src="./assets/img/venzago.jpg"
+              alt="Alberto Venzago"
+              class="card__img"
+              loading="lazy"
+            >
+            <span class="card__badge">On View</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Untitled</h3>
+            <p class="card__artist">Alberto Venzago</p>
+            <p class="card__text">This selected work by Alberto Venzago exemplifies the artist’s ability to move effortlessly between documentary immediacy and carefully constructed visual theatre. Characterized by cinematic composition and emotional ambiguity, the photograph reflects Venzago’s long-standing exploration of staged reality, intimacy, and observation. Within the spatial constraints of Petit Loovre, the work acquires an additional intensity, confronting viewers at unusually close range.</p>
+          </div>
+        </article>
+
+        <article class="card fade-in">
+          <div class="card__img-wrap">
+            <img
+              src="./assets/img/jysk_frame.jpg"
+              alt="Jysk Frame"
+              class="card__img"
+              loading="lazy"
+            >
+            <span class="card__badge">On View</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Untitled</h3>
+            <p class="card__artist">Unknown</p>
+            <p class="card__text">This untitled portrait study employs a reduced visual language to explore presence, silhouette, and compositional balance through bold planes of color and minimal line work. The contrast between the saturated blue headwrap and the muted earth tones creates a calm but deliberate visual rhythm, while the floral element introduces a subtle ornamental tension. Presented within the intimate setting of Petit Loovre, the work resonates with the gallery’s ongoing interest in domestic display, overlooked imagery, and accidental curation.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="visit__inner">
+      <header class="section__header">
+        <p class="section__eyebrow" style="color: var(--color-gold-light)">Practical Information</p>
+        <h2 class="section__title visit__title" id="visit-title">Plan Your Visit</h2>
+      </header>
+      <div class="visit__grid">
+        <div class="visit__block fade-in">
+          <div class="visit__line"></div>
+          <p class="visit__label">Opening Hours</p>
+          <p class="visit__value">Most days</p>
+          <p class="visit__note">Closed Tuesdays, rainy Wednesdays, and during Mercury retrograde.</p>
+        </div>
+        <div class="visit__block fade-in">
+          <div class="visit__line"></div>
+          <p class="visit__label">Admission</p>
+          <p class="visit__value">Free</p>
+          <p class="visit__note">Reservations are strongly discouraged. Walk-ins are tolerated on a case-by-case basis.</p>
+        </div>
+        <div class="visit__block fade-in">
+          <div class="visit__line"></div>
+          <p class="visit__label">Capacity</p>
+          <p class="visit__value">2 visitors</p>
+          <p class="visit__note">Or 1 visitor wearing a winter jacket. We ask that coats be left in the hallway when possible.</p>
+        </div>
+        <div class="visit__block fade-in">
+          <div class="visit__line"></div>
+          <p class="visit__label">Accessibility</p>
+          <p class="visit__value">Step-Free Access</p>
+          <p class="visit__note">Except for the small threshold that everyone trips over. It has been assessed. It will remain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about" aria-labelledby="about-title">
+    <div class="section__inner">
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="section__eyebrow">The Institution</p>
+          <h2 class="section__title" id="about-title">About the Institution</h2>
+          <blockquote class="about__quote">
+            "Petit Loovre explores the fragile boundary between domestic routine and institutional grandeur."
+          </blockquote>
+          <div class="about__body">
+            <p>Founded in the mid '20s, Petit Loovre occupies a unique position within the contemporary art landscape, specifically, a position of approximately 4.2 square metres.</p>
+            <p>The institution operates under the belief that art need not be large to be significant, nor must a gallery possess multiple rooms to possess genuine cultural authority.</p>
+            <p>Our curatorial programme is driven by a commitment to works that reward sustained attention. We do not publish a catalogue. We do not accept artist applications. We have, however, accepted three unsolicited submissions, all from the same individual, all rejected on aesthetic grounds.</p>
+          </div>
+        </div>
+        <div class="about__image-col">
+          <figure class="about__figure">
+            <img
+              src="./assets/img/owners.jpg"
+              alt="Directors and custodians of Petit Loovre"
+              class="about__img"
+              loading="lazy"
+            >
+            <figcaption class="about__caption">Directors and custodians of Petit Loovre.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer" id="contact" role="contentinfo">
+  <div class="footer__main">
+    <div class="footer__inner">
+      <div class="footer__col footer__col--brand">
+        <p class="footer__logo">Petit Loovre</p>
+        <address class="footer__address">
+          Upstairs, first door on the left<br>
+          Private Residence<br>
+          Switzerland
+        </address>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Hours &amp; Access</h3>
+        <ul class="footer__list">
+          <li>Open upon request.</li>
+          <li>Closed during August, brief moments of doubt, and occasionally without notice.</li>
+        </ul>
+        <h3 class="footer__heading" style="margin-top: 1.5rem">Contact</h3>
+        <ul class="footer__list">
+          <li><a href="mailto:enquiries@lepetitloovre.ch" class="footer__link">enquiries@lepetitloovre.ch</a></li>
+          <li class="footer__note">Response times vary. <br>Significantly.</li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Follow</h3>
+        <p class="footer__note" style="margin-top: 1rem">The gallery's social media presence is described by its curator as "aspirational."</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__heading">Newsletter</h3>
+        <p class="footer__text">Stay informed of upcoming exhibitions, closures, and any changes to our remarkably concise schedule.</p>
+        <form class="footer__form" id="newsletter-form" aria-label="Newsletter signup">
+          <label for="newsletter-email" class="visually-hidden">Email address</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            class="footer__input"
+            placeholder="Your email address"
+          >
+          <button type="submit" class="footer__btn">Subscribe</button>
+        </form>
+        <p class="footer__note">We publish, at most, one newsletter per year.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="footer__bottom-inner">
+      <p class="footer__copy">© 2026 Petit Loovre. All rights reserved.</p>
+      <p class="footer__disclaimer">Not affiliated with any major Parisian institution, despite repeated attempts.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="newsletter-modal" id="newsletter-modal" role="dialog" aria-modal="true" aria-labelledby="newsletter-modal-title" aria-hidden="true">
+  <div class="newsletter-modal__backdrop" id="newsletter-modal-backdrop"></div>
+  <div class="newsletter-modal__box">
+    <button class="newsletter-modal__close" id="newsletter-modal-close" aria-label="Close">✕</button>
+    <p class="newsletter-modal__eyebrow">Petit Loovre</p>
+    <h2 class="newsletter-modal__title" id="newsletter-modal-title">Your Interest Has Been Noted.</h2>
+    <div class="newsletter-modal__body">
+      <p>Thank you for your expression of interest in our newsletter. Unfortunately, Petit Loovre's digital infrastructure has not yet developed to the point of retaining email addresses. Your address has not been stored, transmitted, or reviewed.</p>
+      <p>We anticipate launching a functional subscription mechanism following the completion of our second newsletter, which remains dependent on the completion of our first, currently in its second year of editorial consideration.</p>
+      <p>We apologise for any impression of operational technology the form may have created.</p>
+    </div>
+    <button class="newsletter-modal__btn" id="newsletter-modal-confirm">I Understand. Proceed.</button>
+  </div>
+</div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
